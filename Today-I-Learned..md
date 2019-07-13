@@ -1,11 +1,9 @@
-# Welcome to the TIL wiki!
--------------------------------------------------------------------------------
-* **Here is vimboy TIL repo!**
-* **If I write wrong TIL info, please comments to me right info.**
-* **I'm very appreciate to your feed-back! thk!!!**
+# Welcome to my TIL wiki!
+
 -------------------------------------------------------------------------------
 
-**<p>y2019.d0509</p>**
+## _여기는 vimboy's TIL wiki Repo이에요!_
 
-* 성인_수포자를_위한_수학
 
+* 개발자의 소양 중 하나라고 할 수 있는 하루 공부 정리하기!
+* 정리를 해서 남에게 설명할 수 있으면 더욱 좋은 공부가 되지 않을까?!
